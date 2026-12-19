@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-19",
  "count": 67,
  "note": "price = max(EPS*PE_min, BPS*PB_min)；季度财报后才变，平时不用重算",
  "items": [
@@ -215,7 +215,7 @@
   },
   {
    "code": "600901.SH",
-   "name": "XD江苏金",
+   "name": "江苏金租",
    "anchor": 3.42,
    "years": "8.7"
   },
@@ -390,7 +390,7 @@
   {
    "code": "00883.HK",
    "name": "中国海洋石油",
-   "anchor": 12.14,
+   "anchor": 12.07,
    "years": "10.1"
   },
   {
@@ -402,8 +402,8 @@
   {
    "code": "09988.HK",
    "name": "阿里巴巴-W",
-   "anchor": 79.62,
-   "years": "7.0"
+   "anchor": 79.64,
+   "years": "7.1"
   }
  ]
 }
